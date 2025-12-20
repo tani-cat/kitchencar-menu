@@ -1,0 +1,182 @@
+{
+  "base": [
+    {
+      "id": "94a70696-fcdf-465d-a226-c2715419b1da",
+      "name": "プルコギポークビビンバ",
+      "price": 700,
+      "description": ""
+    },
+    {
+      "id": "cc85e447-8beb-47a1-9bd7-ae76cda1d598",
+      "name": "プルコギポーク",
+      "price": 850,
+      "description": ""
+    },
+    {
+      "id": "6ac6b2e3-ab9e-475b-bfb7-16128c703613",
+      "name": "プルコギビビンバ",
+      "price": 800,
+      "description": "当店名物"
+    },
+    {
+      "id": "a23579cd-07d7-4b5b-9409-28446244e0da",
+      "name": "カルビビビンバ",
+      "price": 850,
+      "description": "肉厚カルビに野菜たっぷり"
+    },
+    {
+      "id": "a449e47a-cced-447c-a96c-2d5b8e402f2c",
+      "name": "牛タンビビンバ",
+      "price": 1000,
+      "description": "ちょっとゼイタクなビビンバ"
+    },
+    {
+      "id": "afb67a0f-7f6e-4f10-99ba-b2e2d5a4bca2",
+      "name": "プルコギ",
+      "price": 950,
+      "description": "人気 No.1 安定の美味しさ"
+    },
+    {
+      "id": "12a544bb-7f0c-42ef-9b31-b97098cdc806",
+      "name": "カルビ",
+      "price": 1000,
+      "description": "肉厚ジューシー 特製ダレで召し上がれ"
+    },
+    {
+      "id": "3e58ab99-d656-4a76-90f5-fbd029306f7c",
+      "name": "牛タン",
+      "price": 1200,
+      "description": "たまにはゼイタク"
+    },
+    {
+      "id": "a674c8cc-e17e-4885-89b7-7b5bf60d8b9f",
+      "name": "カルビプルコギ",
+      "price": 1050,
+      "description": "ガッツリいこう"
+    },
+    {
+      "id": "28beb932-7e9e-460d-85ea-844080308739",
+      "name": "牛タンプルコギ",
+      "price": 1100,
+      "description": "絶妙なバランス"
+    },
+    {
+      "id": "cf451099-f800-4d0c-aac2-b56ee409d6d7",
+      "name": "牛タンカルビ",
+      "price": 1150,
+      "description": "リッチな気分"
+    },
+    {
+      "id": "99abd3ed-68b6-4b51-99fa-f18bd531cc13",
+      "name": "三種盛り",
+      "price": 1200,
+      "description": ""
+    },
+    {
+      "id": "9b5eb644-4f32-4a1c-b7f8-b75b74bc7960",
+      "name": "炙りチーズプルコギ",
+      "price": 1050,
+      "description": ""
+    },
+    {
+      "id": "8666fe1c-c01a-4c44-b5e8-c32f8b5550cc",
+      "name": "炙りチーズカルビ",
+      "price": 1100,
+      "description": "店主イチオシ"
+    }
+  ],
+  "option": [
+    {
+      "id": "8f2bf1d3-7266-41b7-9832-ee9b15c0f35f",
+      "name": "ライス特盛",
+      "price": 200,
+      "description": ""
+    },
+    {
+      "id": "4f4eaffe-ac10-433a-8fa0-633f971fd1a9",
+      "name": "ライス少なめ",
+      "price": -50,
+      "description": ""
+    },
+    {
+      "id": "44213bc2-9ad0-4ddb-86af-1e5f0c0044d0",
+      "name": "サラダ増し",
+      "price": 50,
+      "description": ""
+    },
+    {
+      "id": "67d3a3ba-31b3-410f-ab9f-14889975d598",
+      "name": "キムチ増し",
+      "price": 50,
+      "description": ""
+    },
+    {
+      "id": "29ec7dce-ab1b-40b4-9725-950f906144e0",
+      "name": "ナムル増し",
+      "price": 50,
+      "description": ""
+    },
+    {
+      "id": "f25fa288-464e-4c68-9708-7e9c5f58de8a",
+      "name": "コチュジャン",
+      "price": 50,
+      "description": ""
+    },
+    {
+      "id": "517c6e01-7276-4946-8cac-747624b4ad65'",
+      "name": "フライドオニオン",
+      "price": 50,
+      "description": ""
+    },
+    {
+      "id": "898ec002-bc72-49c7-ae72-4b95a0257d2e",
+      "name": "炙りチーズ",
+      "price": 100,
+      "description": ""
+    },
+    {
+      "id": "3ca57b7c-6ff8-413e-a856-a641145ea216",
+      "name": "温玉",
+      "price": 100,
+      "description": ""
+    },
+    {
+      "id": "93ae8641-19ee-4b02-9ef1-c309b11e6316",
+      "name": "肉増し",
+      "price": 200,
+      "description": ""
+    }
+  ],
+  "coupon": [
+    {
+      "id": "d4b5f876-298f-4845-9fe8-2511f79fd80d",
+      "name": "SNSフォロー割引",
+      "price": -100,
+      "description": "Instagram(@sugiwagon)をフォローしてください！"
+    },
+    {
+      "id": "667b8444-fddd-41c6-8826-0f174ab59e00",
+      "name": "SHOP STOPクーポン(50円オフ)",
+      "price": -50,
+      "description": "スタンプ5個で獲得"
+    },
+    {
+      "id": "a65110b0-445d-4b9d-8548-d5a5ec9ff028",
+      "name": "SHOP STOPクーポン(100円オフ)",
+      "price": -100,
+      "description": "スタンプ20個で獲得"
+    },
+    {
+      "id": "a083cd3c-d83f-445b-b2c8-e3a9e92db186",
+      "name": "SHOP STOPクーポン(500円オフ)",
+      "price": -500,
+      "description": "スタンプ60個で獲得"
+    },
+    {
+      "id": "2e8d9f86-864c-4b5a-af5b-456cadc05c25",
+      "name": "SHOP STOPクーポン(1000円オフ)",
+      "price": -1000,
+      "description": "スタンプ80個で獲得"
+    }
+  ]
+}
