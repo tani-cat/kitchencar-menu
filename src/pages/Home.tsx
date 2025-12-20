@@ -10,11 +10,18 @@ import { MultiPanel, SinglePanel } from "@/modules/panel";
 import { Table, TableBody, TableCell, TableHead, TableHeader, TableRow } from "@/components/ui/table";
 import { Car, ShoppingCart, Utensils } from "lucide-react";
 
+const options = [
+  { value: "base", label: "基本メニュー" },
+  { value: "option", label: "オプション" },
+  { value: "coupon", label: "クーポン" },
+]
+
 export default function Home() {
   const [shop, setShop] = useState(shops[0].value);
   const [baseMenu, setBaseMenu] = useState<string | null>(null);
   const [optionSet, setOptionSet] = useState<Set<string>>(new Set());
   const [couponSet, setCouponSet] = useState<Set<string>>(new Set());
+  const [tab, setTab] = useState("base");
   
   const totalPrice = useMemo(() => {
     let value = 0;
@@ -39,7 +46,7 @@ export default function Home() {
 
   return (
     <div >
-      <Card className="p-4 mb-4">
+      <Card className="py-4 mb-4 mx-auto max-w-md gap-2">
         <CardHeader >
           <CardTitle className="text-lg font-semibold">
             <Car className="inline mb-1 mr-2" />
@@ -63,7 +70,7 @@ export default function Home() {
         </CardContent>
       </Card>
 
-      <Card className="p-4 mb-4">
+      <Card className="py-4 mb-4 gap-2">
         <CardHeader>
           <CardTitle className="text-lg font-semibold">
             <Utensils className="inline mb-1 mr-2" />
@@ -71,12 +78,31 @@ export default function Home() {
           </CardTitle>
         </CardHeader>
         <CardContent>
-          <Tabs defaultValue="base">
-            <TabsList>
-              <TabsTrigger value="base">基本メニュー</TabsTrigger>
-              <TabsTrigger value="option">オプション</TabsTrigger>
-              <TabsTrigger value="coupon">クーポン</TabsTrigger>
-            </TabsList>
+          <Tabs value={tab} onValueChange={setTab} className="w-full">
+            {/* mobile */}
+            <div className="sm:hidden">
+              <div className="mb-3">
+                <a href="#result" className="text-sm text-blue-500 hover:underline">ここをクリックして金額を確認</a>
+              </div>
+              <Select value={tab} onValueChange={setTab}>
+                <SelectTrigger className="w-full">
+                  <SelectValue placeholder="" />
+                </SelectTrigger>
+                <SelectContent>
+                  {options.map((option) => (
+                    <SelectItem key={option.value} value={option.value}>{option.label}</SelectItem>
+                  ))}
+                </SelectContent>
+              </Select>
+            </div>
+            {/* sm+ */}
+            <div className="hidden sm:block">
+              <TabsList className="w-full justify-start overflow-x-auto">
+                {options.map((option) => (
+                  <TabsTrigger key={option.value} value={option.value}>{option.label}</TabsTrigger>
+                ))}
+              </TabsList>
+            </div>
             <TabsContent value="base">
               <Label className="text-muted-foreground my-4">1つだけ選択できます。</Label>
               <div className="grid lg:grid-cols-3 gap-2">
@@ -105,9 +131,9 @@ export default function Home() {
         </CardContent>
       </Card>
 
-      <Card className="p-4 max-w-md mx-auto">
+      <Card className="py-4 max-w-md mx-auto gap-2">
         <CardHeader>
-          <CardTitle className="text-lg font-semibold">
+          <CardTitle className="text-lg font-semibold" id="result">
             <ShoppingCart className="inline mb-1 mr-2" />
             選択内容
           </CardTitle>
@@ -164,7 +190,7 @@ export default function Home() {
               })}
             </TableBody>
           </Table>
-          <Label className="my-2 font-semibold text-lg">合計: {totalPrice.toLocaleString()}円</Label>
+          <Label className="my-2 font-semibold text-md lg:text-lg">合計: {totalPrice.toLocaleString()}円</Label>
         </CardContent>
       </Card>
     </div>

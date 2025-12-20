@@ -13,17 +13,17 @@ function BasePanelContent({ menuItem }: PanelContentProps) {
     <CardContent className={cn(menuItem.description ? "grid gap-2" : "flex items-center gap-2")}>
       <div className="flex justify-between w-full">
         <div className="pr-3">
-          <div className="text-start text-lg font-semibold">
+          <div className="text-start lg:text-lg font-semibold">
             {menuItem.name}
           </div>
           {menuItem.description && (
-            <div className="text-start text-muted-foreground text-sm">
+            <div className="text-start text-muted-foreground text-xs lg:text-sm">
               {menuItem.description}
             </div>
           )}
         </div>
         <div className={cn(
-          "text-end font-medium shrink-0",
+          "text-end font-medium shrink-0 text-sm lg:text-base",
           menuItem.price > 0 ? "" : "text-red-500"
         )}>
           {menuItem.price.toLocaleString()}円
