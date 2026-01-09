@@ -1,0 +1,158 @@
+{
+  "base": [
+    {
+      "id": "3c0b2e60-c463-4f1f-a51d-607803670a03",
+      "name": "①ローストビーフ牛すじカレー",
+      "price": 1100,
+      "description": "低温調理で仕上げたしっとりジューシーなローストビーフをトッピング"
+    },
+    {
+      "id": "fe42b162-cf8c-41d8-9344-ef5f3f878678",
+      "name": "②牛すじカレー",
+      "price": 800,
+      "description": ""
+    },
+    {
+      "id": "5cd8f2da-daa6-4844-adb8-afbccfde20e5",
+      "name": "③ジャンボソーセージ牛すじカレー",
+      "price": 1000,
+      "description": "食べ応え抜群のBIGな粗挽きソーセージをトッピング"
+    },
+    {
+      "id": "77f22b73-dc45-4a80-9029-310eea902b8e",
+      "name": "④ホールスパイスのキーマカレー",
+      "price": 900,
+      "description": "辛さは控えめ、だけどしっかりスパイスを感じられる合い挽きキーマ"
+    },
+    {
+      "id": "9ee13937-6f05-497f-8115-fab72d1e55a1",
+      "name": "⑤スペシャルカレー（ローストビーフ温玉あいがけ）",
+      "price": 1300,
+      "description": "よくばりさんにお得な満腹カレー　当店の魅力が一皿に詰まった逸品"
+    },
+    {
+      "id": "41dbd923-f065-4195-b771-ee5a4b02b373",
+      "name": "⑥あいがけカレー",
+      "price": 1000,
+      "description": "牛すじカレーとキーマカレーあなたはどっちがお好み？"
+    },
+    {
+      "id": "aea406e0-977d-44e4-89c6-27e172a1c19e",
+      "name": "⑦ローストビーフ丼",
+      "price": 1100,
+      "description": "ご飯が見えないくらいの自慢のローストビーフと温玉、ミニサラダ付き"
+    }
+  ],
+  "option": [
+    {
+      "id": "7218bc03-84f5-4638-94b2-9bfbbf50150f",
+      "name": "ライス小盛り",
+      "price": -50,
+      "description": ""
+    },
+    {
+      "id": "a362891b-f190-4bc8-995c-89a465235376",
+      "name": "ライス大盛り",
+      "price": 200,
+      "description": ""
+    },
+    {
+      "id": "b15e432e-30ce-4677-b519-207f75ff1922",
+      "name": "ナス",
+      "price": 100,
+      "description": ""
+    },
+    {
+      "id": "abf40d47-d016-4502-9183-dc055ca8cf94",
+      "name": "ホウレンソウ",
+      "price": 100,
+      "description": ""
+    },
+    {
+      "id": "0799d5d2-f8dd-4663-a753-768343e66900",
+      "name": "人参のラペ",
+      "price": 100,
+      "description": ""
+    },
+    {
+      "id": "ce356220-5d96-41be-943a-ad18f95f9e8b",
+      "name": "チーズ",
+      "price": 100,
+      "description": ""
+    },
+    {
+      "id": "6436d148-06ac-4a8a-be0f-233b81e022be",
+      "name": "きゅうりのピクルス",
+      "price": 50,
+      "description": ""
+    },
+    {
+      "id": "5001188e-46d5-45c3-9628-d1b8ed6553b9",
+      "name": "オニオンフライ増し",
+      "price": 50,
+      "description": ""
+    },
+    {
+      "id": "cf9f63b1-ef95-4450-8577-72d53d816532",
+      "name": "温玉",
+      "price": 100,
+      "description": ""
+    },
+    {
+      "id": "c02746e1-da65-4046-b684-4dfeb248db0a",
+      "name": "ハーフローストビーフ",
+      "price": 300,
+      "description": ""
+    },
+    {
+      "id": "287cafb9-dd37-4543-9109-41749f157edd",
+      "name": "ジャンボソーセージ",
+      "price": 200,
+      "description": ""
+    },
+    {
+      "id": "30755bc2-c59f-4ee3-a847-03193b5366c5",
+      "name": "辛パウダー",
+      "price": 50,
+      "description": ""
+    },
+    {
+      "id": "61a9cd82-ea28-4f27-bbc0-4b94ebd70561",
+      "name": "牛すじカレールー（1人前）",
+      "price": 500,
+      "description": ""
+    },
+    {
+      "id": "cbc14c4c-c885-443e-99b7-a912456fbc2b",
+      "name": "牛すじカレールー（2人前）",
+      "price": 800,
+      "description": ""
+    }
+  ],
+  "coupon": [
+    {
+      "id": "667b8444-fddd-41c6-8826-0f174ab59e00",
+      "name": "SHOP STOPクーポン(50円オフ)",
+      "price": -50,
+      "description": "スタンプ5個で獲得"
+    },
+    {
+      "id": "a65110b0-445d-4b9d-8548-d5a5ec9ff028",
+      "name": "SHOP STOPクーポン(100円オフ)",
+      "price": -100,
+      "description": "スタンプ20個で獲得"
+    },
+    {
+      "id": "a083cd3c-d83f-445b-b2c8-e3a9e92db186",
+      "name": "SHOP STOPクーポン(500円オフ)",
+      "price": -500,
+      "description": "スタンプ60個で獲得"
+    },
+    {
+      "id": "2e8d9f86-864c-4b5a-af5b-456cadc05c25",
+      "name": "SHOP STOPクーポン(1000円オフ)",
+      "price": -1000,
+      "description": "スタンプ80個で獲得"
+    }
+  ]
+}

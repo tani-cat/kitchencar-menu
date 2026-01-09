@@ -1,5 +1,6 @@
 import shops from './shops.json'
 import sugiwagon from './menu/sugiwagon.json'
+import cafebb from './menu/cafebb.json'
 
 type MenuItem = {
   id: string;
@@ -18,6 +19,7 @@ type MenuData = {
 
 const menus: MenuData = {
   sugiwagon: sugiwagon,
+  cafebb: cafebb,
 }
 
 export { type MenuItem, shops, menus }
