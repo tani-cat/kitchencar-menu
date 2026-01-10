@@ -9,6 +9,7 @@ import { shops, menus } from "@/data";
 import { MultiPanel, SinglePanel } from "@/modules/panel";
 import { Table, TableBody, TableCell, TableHead, TableHeader, TableRow } from "@/components/ui/table";
 import { Car, ShoppingCart, Utensils } from "lucide-react";
+import { Button } from "@/components/ui/button";
 
 const options = [
   { value: "base", label: "基本メニュー" },
@@ -191,6 +192,14 @@ export default function Home() {
             </TableBody>
           </Table>
           <Label className="my-2 font-semibold text-md lg:text-lg">合計: {totalPrice.toLocaleString()}円</Label>
+          <div>
+            <Button variant="default" className="bg-white border border-red-500 text-red-500 hover:bg-red-500 hover:text-white active:bg-red-700 active:border-red-700" onClick={() => {
+              setBaseMenu(null);
+              setOptionSet(new Set());
+              setCouponSet(new Set());
+              setTab("base");
+            }}>選択をクリアする</Button>
+          </div>
         </CardContent>
       </Card>
     </div>
