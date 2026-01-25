@@ -5,7 +5,7 @@ import { Label } from "@/components/ui/label";
 import { Select, SelectTrigger, SelectValue, SelectLabel, SelectContent, SelectItem, SelectGroup } from "@/components/ui/select";
 import { Tabs, TabsContent, TabsList, TabsTrigger } from "@/components/ui/tabs";
 
-import { shops, menus } from "@/data";
+import { shops, shopMenus } from "@/data";
 import { MultiPanel, SinglePanel } from "@/modules/panel";
 import { Table, TableBody, TableCell, TableHead, TableHeader, TableRow } from "@/components/ui/table";
 import { Car, ShoppingCart, Utensils } from "lucide-react";
@@ -28,16 +28,16 @@ export default function Home() {
     let value = 0;
     // baseMenu
     if (baseMenu) {
-      value += menus[shop]?.base.find(item => item.id === baseMenu)?.price || 0;
+      value += shopMenus[shop]?.base.find(item => item.id === baseMenu)?.price || 0;
     }
     // optionSet
-    menus[shop]?.option.forEach((menuItem) => {
+    shopMenus[shop]?.option.forEach((menuItem) => {
       if (optionSet.has(menuItem.id)) {
         value += menuItem.price;
       }
     });
     // couponSet
-    menus[shop]?.coupon.forEach((menuItem) => {
+    shopMenus[shop]?.coupon.forEach((menuItem) => {
       if (couponSet.has(menuItem.id)) {
         value += menuItem.price;
       }
@@ -107,23 +107,23 @@ export default function Home() {
             <TabsContent value="base">
               <Label className="text-muted-foreground my-4">1つだけ選択できます。</Label>
               <div className="grid lg:grid-cols-3 gap-2">
-                {shop && menus[shop]?.base.map((menuItem, index) => (
+                {shop && shopMenus[shop]?.base.map((menuItem, index) => (
                   <SinglePanel key={index} menuItem={menuItem} selectedItem={baseMenu} setSelectedItem={setBaseMenu} />
                 ))}
               </div>
             </TabsContent>
             <TabsContent value="option">
-              <Label className="text-muted-foreground my-4">複数選択できます。</Label>
+              <Label className="text-muted-foreground my-4">{shopMenus[shop]?.option.length ? "オプションは複数選択できます。" : "追加できるオプションはありません。"}</Label>
               <div className="grid lg:grid-cols-3 gap-2">
-                {shop && menus[shop]?.option.map((menuItem, index) => (
+                {shop && shopMenus[shop]?.option.map((menuItem, index) => (
                   <MultiPanel key={index} menuItem={menuItem} selectedItem={optionSet} setSelectedItem={setOptionSet} />
                 ))}
               </div>
             </TabsContent>
             <TabsContent value="coupon">
-              <Label className="text-muted-foreground my-4">複数選択できます。</Label>
+              <Label className="text-muted-foreground my-4">{shopMenus[shop]?.coupon.length ? "クーポンは複数選択できます。" : "利用できるクーポンはありません。"}</Label>
               <div className="grid lg:grid-cols-3 gap-2">
-                {shop && menus[shop]?.coupon.map((menuItem, index) => (
+                {shop && shopMenus[shop]?.coupon.map((menuItem, index) => (
                   <MultiPanel key={index} menuItem={menuItem} selectedItem={couponSet} setSelectedItem={setCouponSet} />
                 ))}
               </div>
@@ -149,7 +149,7 @@ export default function Home() {
             </TableHeader>
             <TableBody>
               {baseMenu && (() => {
-                const menuItem = menus[shop!].base.find(item => item.id === baseMenu)!;
+                const menuItem = shopMenus[shop!].base.find(item => item.id === baseMenu)!;
                 return (
                   <TableRow>
                     <TableCell className="text-start">{menuItem.name}</TableCell>
@@ -158,7 +158,7 @@ export default function Home() {
                 );
               })()}
               {[...optionSet].map((optionId) => {
-                const menuItem = menus[shop!].option.find(item => item.id === optionId)!;
+                const menuItem = shopMenus[shop!].option.find(item => item.id === optionId)!;
                 return (
                   <TableRow key={optionId}>
                     <TableCell className="text-start">{menuItem.name}</TableCell>
@@ -174,7 +174,7 @@ export default function Home() {
                 );
               })}
               {[...couponSet].map((couponId) => {
-                const menuItem = menus[shop!].coupon.find(item => item.id === couponId)!;
+                const menuItem = shopMenus[shop!].coupon.find(item => item.id === couponId)!;
                 return (
                   <TableRow key={couponId}>
                     <TableCell className="text-start">{menuItem.name}</TableCell>
@@ -189,6 +189,7 @@ export default function Home() {
                   </TableRow>
                 );
               })}
+
             </TableBody>
           </Table>
           <Label className="my-2 font-semibold text-md lg:text-lg">合計: {totalPrice.toLocaleString()}円</Label>

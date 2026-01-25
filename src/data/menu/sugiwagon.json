@@ -3,14 +3,12 @@
     {
       "id": "94a70696-fcdf-465d-a226-c2715419b1da",
       "name": "プルコギポークビビンバ",
-      "price": 700,
-      "description": ""
+      "price": 700
     },
     {
       "id": "cc85e447-8beb-47a1-9bd7-ae76cda1d598",
       "name": "プルコギポーク",
-      "price": 850,
-      "description": ""
+      "price": 850
     },
     {
       "id": "6ac6b2e3-ab9e-475b-bfb7-16128c703613",
@@ -69,14 +67,12 @@
     {
       "id": "99abd3ed-68b6-4b51-99fa-f18bd531cc13",
       "name": "三種盛り",
-      "price": 1200,
-      "description": ""
+      "price": 1200
     },
     {
       "id": "9b5eb644-4f32-4a1c-b7f8-b75b74bc7960",
       "name": "炙りチーズプルコギ",
-      "price": 1050,
-      "description": ""
+      "price": 1050
     },
     {
       "id": "8666fe1c-c01a-4c44-b5e8-c32f8b5550cc",
@@ -89,62 +85,52 @@
     {
       "id": "8f2bf1d3-7266-41b7-9832-ee9b15c0f35f",
       "name": "ライス特盛",
-      "price": 200,
-      "description": ""
+      "price": 200
     },
     {
       "id": "4f4eaffe-ac10-433a-8fa0-633f971fd1a9",
       "name": "ライス少なめ",
-      "price": -50,
-      "description": ""
+      "price": -50
     },
     {
       "id": "44213bc2-9ad0-4ddb-86af-1e5f0c0044d0",
       "name": "サラダ増し",
-      "price": 50,
-      "description": ""
+      "price": 50
     },
     {
       "id": "67d3a3ba-31b3-410f-ab9f-14889975d598",
       "name": "キムチ増し",
-      "price": 50,
-      "description": ""
+      "price": 50
     },
     {
       "id": "29ec7dce-ab1b-40b4-9725-950f906144e0",
       "name": "ナムル増し",
-      "price": 50,
-      "description": ""
+      "price": 50
     },
     {
       "id": "f25fa288-464e-4c68-9708-7e9c5f58de8a",
       "name": "コチュジャン",
-      "price": 50,
-      "description": ""
+      "price": 50
     },
     {
       "id": "517c6e01-7276-4946-8cac-747624b4ad65",
       "name": "フライドオニオン",
-      "price": 50,
-      "description": ""
+      "price": 50
     },
     {
       "id": "898ec002-bc72-49c7-ae72-4b95a0257d2e",
       "name": "炙りチーズ",
-      "price": 100,
-      "description": ""
+      "price": 100
     },
     {
       "id": "3ca57b7c-6ff8-413e-a856-a641145ea216",
       "name": "温玉",
-      "price": 100,
-      "description": ""
+      "price": 100
     },
     {
       "id": "93ae8641-19ee-4b02-9ef1-c309b11e6316",
       "name": "肉増し",
-      "price": 200,
-      "description": ""
+      "price": 200
     }
   ],
   "coupon": [
@@ -153,30 +139,6 @@
       "name": "SNSフォロー割引",
       "price": -100,
       "description": "Instagram(@sugiwagon)をフォロー"
-    },
-    {
-      "id": "667b8444-fddd-41c6-8826-0f174ab59e00",
-      "name": "SHOP STOPクーポン(50円オフ)",
-      "price": -50,
-      "description": "スタンプ5個で獲得"
-    },
-    {
-      "id": "a65110b0-445d-4b9d-8548-d5a5ec9ff028",
-      "name": "SHOP STOPクーポン(100円オフ)",
-      "price": -100,
-      "description": "スタンプ20個で獲得"
-    },
-    {
-      "id": "a083cd3c-d83f-445b-b2c8-e3a9e92db186",
-      "name": "SHOP STOPクーポン(500円オフ)",
-      "price": -500,
-      "description": "スタンプ60個で獲得"
-    },
-    {
-      "id": "2e8d9f86-864c-4b5a-af5b-456cadc05c25",
-      "name": "SHOP STOPクーポン(1000円オフ)",
-      "price": -1000,
-      "description": "スタンプ80個で獲得"
     }
   ]
 }

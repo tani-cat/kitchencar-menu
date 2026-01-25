@@ -1,0 +1,30 @@
+{
+  "base": [],
+  "option": [],
+  "coupon": [
+    {
+      "id": "667b8444-fddd-41c6-8826-0f174ab59e00",
+      "name": "SHOP STOPクーポン(50円オフ)",
+      "price": -50,
+      "description": "スタンプ5個で獲得"
+    },
+    {
+      "id": "a65110b0-445d-4b9d-8548-d5a5ec9ff028",
+      "name": "SHOP STOPクーポン(100円オフ)",
+      "price": -100,
+      "description": "スタンプ20個で獲得"
+    },
+    {
+      "id": "a083cd3c-d83f-445b-b2c8-e3a9e92db186",
+      "name": "SHOP STOPクーポン(500円オフ)",
+      "price": -500,
+      "description": "スタンプ60個で獲得"
+    },
+    {
+      "id": "2e8d9f86-864c-4b5a-af5b-456cadc05c25",
+      "name": "SHOP STOPクーポン(1000円オフ)",
+      "price": -1000,
+      "description": "スタンプ80個で獲得"
+    }
+  ]
+}
