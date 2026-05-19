@@ -8,6 +8,14 @@
     ]
   },
   {
+    "id": "1b1c9371-e4e0-467f-bbbc-abcae81958eb",
+    "value": "itawaru",
+    "name": "itawaru",
+    "inherit": [
+      "shopstop"
+    ]
+  },
+  {
     "id": "bb31d66c-38c5-4595-b8ca-1e6e42297d23",
     "value": "cafebb",
     "name": "cafe bb",

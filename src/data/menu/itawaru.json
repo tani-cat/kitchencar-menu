@@ -1,0 +1,133 @@
+{
+  "base": [
+    {
+      "id": "015712bf-d6f3-4554-a55d-5218038e4e0f",
+      "name": "①タンドリーチキン＆キーマカレー",
+      "price": 1000,
+      "description": "人気No.1"
+    },
+    {
+      "id": "1db9b110-9df1-4b7f-9f53-f612389a35b4",
+      "name": "②タンドリーチキン＆チキンカレー",
+      "price": 1000,
+      "description": "人気No.2"
+    },
+    {
+      "id": "e7891a97-cd06-4033-8d19-8cf2eae78b4f",
+      "name": "③キーマカレー＆チキンカレー",
+      "price": 1000,
+      "description": ""
+    },
+    {
+      "id": "b92b01c4-fb4b-4ad1-bd82-83b2b5d6b903",
+      "name": "④タンドリーチキン＆カレー2種",
+      "price": 1100,
+      "description": "おすすめ（キーマ＆チキン）"
+    },
+    {
+      "id": "4a8ad5fa-425e-4073-9eab-250f1552ca37",
+      "name": "⑤タンドリーチキンオーバーライス",
+      "price": 900,
+      "description": ""
+    },
+    {
+      "id": "1e19786f-48f3-4bba-83af-45bc64e3931b",
+      "name": "⑥タンドリーチキン",
+      "price": 800,
+      "description": "ライスあり"
+    },
+    {
+      "id": "e8afd40e-b774-4e6c-9fea-3e2c62328067",
+      "name": "⑦キーマカレー",
+      "price": 900,
+      "description": ""
+    },
+    {
+      "id": "7fa04e19-5a30-482c-9c08-58ebc4793d43",
+      "name": "⑧チキンカレー",
+      "price": 900,
+      "description": ""
+    },
+    {
+      "id": "5b05a3e3-8221-49e7-8ac7-c08034938525",
+      "name": "スペシャルメニューA",
+      "price": 1100,
+      "description": "タンドリーチキンオーバーライス＆キーマカレー"
+    },
+    {
+      "id": "11318299-3400-41ac-a695-d65ed1e4d48d",
+      "name": "スペシャルメニューB",
+      "price": 1100,
+      "description": "タンドリーチキンオーバーライス＆チキンカレー"
+    },
+    {
+      "id": "5cf2ab4b-b83e-447d-a447-26b61c207163",
+      "name": "スペシャルメニューC",
+      "price": 1200,
+      "description": "タンドリーチキンオーバーライス＆カレー2種"
+    }
+  ],
+  "option": [
+    {
+      "id": "6f127126-c774-4280-b9dd-1fc1b25f9e49",
+      "name": "ライス大盛300g",
+      "price": 100,
+      "description": "通常は200g"
+    },
+    {
+      "id": "8fa8d71c-0e19-49d4-8bd2-680a98484874",
+      "name": "ライス少なめ150g",
+      "price": -50,
+      "description": ""
+    },
+    {
+      "id": "b2de709e-58e0-4755-a2a6-0c17c5ab4a31",
+      "name": "カレールー増量",
+      "price": 100,
+      "description": ""
+    },
+    {
+      "id": "62d452c2-b140-4c56-b768-dd769be7bd1a",
+      "name": "半熟卵",
+      "price": 100,
+      "description": ""
+    },
+    {
+      "id": "9158cc8d-5788-43c1-a7b9-e75c73d29d2a",
+      "name": "チーズ",
+      "price": 50,
+      "description": ""
+    },
+    {
+      "id": "84359f69-b224-4e50-b3fa-5bb7e1a29d33",
+      "name": "フライドオニオン",
+      "price": 50,
+      "description": ""
+    },
+    {
+      "id": "b9233abb-7e6e-4cf4-bdd2-a44d6b98c414",
+      "name": "ピクルス増量",
+      "price": 50,
+      "description": ""
+    },
+    {
+      "id": "8f1740a8-f2ba-4858-9cc5-4815156708a7",
+      "name": "タンドリーチキン1P",
+      "price": 150,
+      "description": ""
+    },
+    {
+      "id": "8d63fbd8-6ff4-4bb4-896d-3f11deb84239",
+      "name": "タンドリーチキン3P",
+      "price": 400,
+      "description": "50円お得"
+    },
+    {
+      "id": "404ee8d9-ac56-4e63-a443-f3e877fb568a",
+      "name": "タンドリーチキン6P",
+      "price": 750,
+      "description": "150円お得"
+    }
+  ],
+  "coupon": []
+}

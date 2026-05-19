@@ -1,5 +1,6 @@
 import shopRaw from './shops.json'
 import sugiwagon from './menu/sugiwagon.json'
+import itawaru from './menu/itawaru.json'
 import cafebb from './menu/cafebb.json'
 import mamiyado from './menu/mamiyado.json'
 import shopstop from './menu/shopstop.json'
@@ -31,10 +32,11 @@ const shops = shopRaw as ShopData[];
 
 // jsonファイルの読み込み
 const shopMenusRaw: MenuData = {
-  sugiwagon: sugiwagon,
-  cafebb: cafebb,
-  mamiyado: mamiyado,
-  shopstop: shopstop,
+  sugiwagon,
+  itawaru,
+  cafebb,
+  mamiyado,
+  shopstop,
 }
 
 // 店舗共通のメニューを統合
