@@ -1,6 +1,7 @@
 import shopRaw from './shops.json'
 import sugiwagon from './menu/sugiwagon.json'
 import itawaru from './menu/itawaru.json'
+import greenspain from './menu/greenspain.json'
 import cafebb from './menu/cafebb.json'
 import mamiyado from './menu/mamiyado.json'
 import shopstop from './menu/shopstop.json'
@@ -34,6 +35,7 @@ const shops = shopRaw as ShopData[];
 const shopMenusRaw: MenuData = {
   sugiwagon,
   itawaru,
+  greenspain,
   cafebb,
   mamiyado,
   shopstop,
